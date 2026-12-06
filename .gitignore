@@ -1,0 +1,16 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+.env
+.env.*
+.streamlit/secrets.toml
+.idea/
+.run/
+.DS_Store
+backups/
+outputs/
+work/
+requirements-lock.txt
+requirements-dev.txt

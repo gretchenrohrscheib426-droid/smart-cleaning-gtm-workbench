@@ -1,0 +1,7 @@
+id,source_id,verification_status,verified_on,checked_reference_price,price_evidence,stock_evidence,comparability,verification_note,source_url
+N01,P01,有效参照,2026-12-06,1499,页面显示 1499 PLN,页面显示 Dostępny / 可加入购物车,高配；配置与旗舰样本不完全可比,可作为零售报价截面；未核验最终结算和长期供货,https://www.x-kom.pl/p/1326336-robot-sprzatajacy-narwal-freo-z-ultra-szary.html
+N02,P02,历史/缺货,2026-12-06,1699,类目页显示 1699 PLN,页面显示 Chwilowo niedostępny / 暂时缺货,旗舰；灰白颜色必须分开核对,记录历史缺货报价；不纳入有效可购价格中位数,https://www.x-kom.pl/g-64/c/2960-roboty-sprzatajace.html?page=6
+E01,P03,有效参照,2026-12-06,2199,活动页显示 2199 PLN；原价 2599 PLN,页面提供 Kup teraz 购买入口,旗舰；12月限时活动,活动标注 2026-12-01 至 12-31；须按活动期重新核查,https://www.ecovacspoland.pl/370-black-week
+E02,P04,有效参照,2026-12-06,2699,促销页面显示 2699 PLN；原价 3449 PLN,页面提供 Kup teraz 购买入口,旗舰；12月限时活动,活动标注 2026-12-01 至 12-31；须按活动期重新核查,https://www.ecovacspoland.pl/index.php?controller=best-sales&page=2
+R01,P05,有效参照,2026-12-06,1799,活动页显示 1799 PLN；划线价 2499 PLN,页面提供 Kup teraz / Dodaj do koszyka,高配；配置与旗舰样本不完全可比,促销结束日未核实；实际结算金额和库存需现场确认,https://pl.roborock.com/pages/roborock-deals-pd2
+R02,P06,待复核,2026-12-06,2699,活动页显示 2699 PLN；划线价 5099 PLN,同页出现 Kup teraz / Dodaj do koszyka 与 Brak w magazynie,旗舰；促销入口与库存提示矛盾,待人工确认库存与结算可购性；暂不纳入有效报价统计,https://pl.roborock.com/pages/roborock-deals-pd2

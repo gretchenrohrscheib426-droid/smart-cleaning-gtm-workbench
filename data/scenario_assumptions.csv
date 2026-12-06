@@ -1,0 +1,17 @@
+parameter,default_value,unit,data_kind,description
+retail_gross,2460,PLN/台,教学情景假设,新品终端含税售价
+vat_rate,0.23,比例,官方标准税率参考/需业务核实,波兰标准VAT; 交易适用情况未核实
+unit_cost,1200,PLN/台,教学情景假设,单台产品成本
+platform_rate,0.10,比例,教学情景假设,直营电商平台费占不含税收入比例
+direct_logistics,100,PLN/台,教学情景假设,直营物流与履约费用
+direct_promotion,100,PLN/台,教学情景假设,直营单台变动推广费用
+target_margin,0.20,比例,教学情景假设,品牌目标单台贡献率
+supply_net,1650,PLN/台,教学情景假设,经销商不含税供货价
+dealer_logistics,50,PLN/台,教学情景假设,品牌经销发货物流
+dealer_support,50,PLN/台,教学情景假设,品牌经销营销支持
+scenario_units,100,台,教学情景假设,测算销量而非预测
+budget_kol,6000,PLN,教学情景假设,KOL一次性测评
+budget_social,5000,PLN,教学情景假设,社媒固定活动制作
+budget_video,4000,PLN,教学情景假设,宣传视频制作
+budget_event,3000,PLN,教学情景假设,线下展示活动
+budget_other,2000,PLN,教学情景假设,其他固定上市预算

@@ -1,0 +1,6 @@
+# Runtime versions already verified on the Windows workbench.
+streamlit==1.68.0
+pandas==2.3.3
+numpy==2.5.5
+plotly==6.9.0
+openpyxl==3.1.5
