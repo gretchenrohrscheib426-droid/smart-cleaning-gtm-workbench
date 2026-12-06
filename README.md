@@ -4,6 +4,8 @@ Smart Cleaning GTM Pricing & Business Planning Workbench
 
 基于六款公开竞品报价与明确教学假设的交互式分析：市场研究、新品定价、直营/经销价值链、促销敏感性、Business Plan及Excel/Markdown导出。
 
+GitHub 仓库：https://github.com/gretchenrohrscheib426-droid/smart-cleaning-gtm-workbench
+
 ## 在线访问
 
 当前尚未完成云端部署。此处仅在取得平台真实网址并通过匿名浏览器验收后更新。
@@ -29,7 +31,7 @@ data/competitors.csv与SQLite包含6款Narwal、Ecovacs、Roborock公开网页�
 
 ## 云端部署配置
 
-平台：免费的Streamlit Community Cloud（https://share.streamlit.io/）。仓库与公网URL以实际创建结果为准，不使用付费API、服务器或域名。
+平台：免费的Streamlit Community Cloud（https://share.streamlit.io/）。仓库已创建；公网URL待平台部署确认，不使用付费API、服务器或域名。
 Branch: main；Main file path: app.py；Advanced settings → Python version: 3.13；不需要Secrets或packages.txt。
 运行依赖仅requirements.txt中的5项；测试另用requirements-test.txt。公开仓库不包含本地环境、缓存、备份、个人材料或历史输出。
 部署后在Settings → Sharing确认Who can view this app为This app is public and searchable，并在未登录的新浏览器会话验收。
