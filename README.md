@@ -4,11 +4,11 @@ Smart Cleaning GTM Pricing & Business Planning Workbench
 
 基于六款公开竞品报价与明确教学假设的交互式分析：市场研究、新品定价、直营/经销价值链、促销敏感性、Business Plan及Excel/Markdown导出。
 
-GitHub 仓库：https://github.com/gretchenrohrscheib426-droid/smart-cleaning-gtm-workbench
+[GitHub 源代码](https://github.com/gretchenrohrscheib426-droid/smart-cleaning-gtm-workbench)
 
 ## 在线访问
 
-当前尚未完成云端部署。此处仅在取得平台真实网址并通过匿名浏览器验收后更新。
+[打开公开商业分析工作台](https://smart-cleaning-gtm.streamlit.app/)。访客可直接调整情景、比较渠道收益并下载报告，无需登录。
 
 ## 本地运行
 
@@ -31,10 +31,10 @@ data/competitors.csv与SQLite包含6款Narwal、Ecovacs、Roborock公开网页�
 
 ## 云端部署配置
 
-平台：免费的Streamlit Community Cloud（https://share.streamlit.io/）。仓库已创建；公网URL待平台部署确认，不使用付费API、服务器或域名。
+应用托管在 Streamlit Community Cloud 免费方案上，使用仓库中的公开数据与本地计算。
 Branch: main；Main file path: app.py；Advanced settings → Python version: 3.13；不需要Secrets或packages.txt。
 运行依赖仅requirements.txt中的5项；测试另用requirements-test.txt。公开仓库不包含本地环境、缓存、备份、个人材料或历史输出。
-部署后在Settings → Sharing确认Who can view this app为This app is public and searchable，并在未登录的新浏览器会话验收。
+公开设置为 `Settings → Sharing → This app is public and searchable`。
 
 ## SQLite、会话和导出
 
@@ -52,4 +52,4 @@ python -m pytest -q
 提交代码到部署分支将触发Community Cloud更新；依赖更新需重新安装。请先运行测试，避免修改经过验证的财务口径。
 缺模块：核对根目录requirements.txt；数据找不到：保持core、pages、data大小写和文件名，勿单独上传app.py；数据库权限错误：查询使用只读或内存回退，无需持久化共享写入；启动失败：核对Python3.13并查看Manage app日志；休眠后点击唤醒并等待重新启动，再用匿名会话复验。
 
-部署状态、Python/依赖安装、首页六页、参数、下载及匿名访问均应以实际执行记录为准。
+云端使用 Python 3.13.18。上线时使用独立匿名浏览器会话验收，重启后可重新加载六款竞品与默认情景。
